@@ -35,16 +35,22 @@ toc:
         subnav:
         - title: Eingeschränkte Nutzung – Nur Ansicht
           url: ansicht.html
-        - title: Eingeschränkte Nutzung – Anmeldung
+        - title: Eingeschränkte Zugang – Anmeldung
           url: saechsischezeitung.html
-        - title: Eingeschränkte Nutzung – PC-Arbeitsplätze (SLUB)
-          url: kuenstlerbuecher.html
+        - title: Eingeschränkte Zugang – PC-Arbeitsplätze (SLUB)
+          url: arbeitsplaetze.html
         - title: Eingeschränkter Zugang – Arbeitsplätze Mediathek
           url: mediathek.html
         - title: Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen
-          url: aufsicht.html
+          url: sammlungen.html
         - title: Gebrauchs- und Reklamegrafik
           url: grafik.html
+        -title: Klemperer
+          url: klemperer.html
+        -title: Künstlerbücher
+          url: kuenstlerbuecher.html
+        -title: Sächsische Zeitung\n
+          url: saechsischezeitung.html
       - title: Bestehende Elemente für Retrodigitalisate
         url: adjustments_elements_existing.html
       - title: Neue Elemente für Retrodigitalisate
