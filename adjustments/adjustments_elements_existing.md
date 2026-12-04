@@ -27,7 +27,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
     * Bestimmte Elemente des digitalen Objekts können flexibel heruntergeladen werden, wie zum Beispiel: Dateigruppen, IIIF-Manifeste, METS-Datei.
   * **Beispiele:**
     * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
-    * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/kuenstlerbuecher.md)
+    * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
     * [Eingeschränkter Zugang - Anmeldung](/adjustments/saechsischezeitung.md)
 * **index**
   * **Relevanz:** Ja
@@ -35,7 +35,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
     * Volltexte (und verwandte Derivate) der digitalen Objekte werden indexiert und können durchsucht werden.
   * **Beispiele:**
     * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
-    * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/kuenstlerbuecher.md)
+    * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
     * [Eingeschränkter Zugang - Anmeldung](/adjustments/saechsischezeitung.md)
 * **lend**
   * **Relevanz:** Nein
