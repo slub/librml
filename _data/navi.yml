@@ -33,19 +33,23 @@ toc:
       - title: Beispiele
         url: adjustments_examples.html
         subnav:
-        - title: Mediathek - Nur Ansicht
+        - title: Eingeschränkte Nutzung - Nur Ansicht
           url: ansicht.html
-        - title: Arbeitsplätze Mediathek
+        - title: Eingeschränkter Zugang - SLUB-Nutzende
+          url: saechsischezeitung.html
+        - title: Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)
+          url: arbeitsplaetze.html
+        - title: Eingeschränkter Zugang - Arbeitsplätze Mediathek
           url: mediathek.html
-        - title: Arbeitsplätze Mediathek - Persönlichkeitsrecht
-          url: persrecht.html
-        - title: Arbeitsplätze Mediathek - Unter Aufsicht
-          url: aufsicht.html
+        - title: Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen
+          url: sammlungen.html
         - title: Gebrauchs- und Reklamegrafik
           url: grafik.html
-        - title: Künstlerbücher
+        -title: Klemperer
+          url: klemperer.html
+        -title: Künstlerbücher
           url: kuenstlerbuecher.html
-        - title: Sächsische Zeitung
+        -title: Sächsische Zeitung\n
           url: saechsischezeitung.html
       - title: Bestehende Elemente für Retrodigitalisate
         url: adjustments_elements_existing.html
