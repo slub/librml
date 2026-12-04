@@ -63,7 +63,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
     * Vgl. auch <https://github.com/slub/librml/issues/178>
   * **Beispiele:**
     * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
-    * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](kuenstlerbuecher.md)
+    * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
     * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **read**
   * **Relevanz:** Ja
@@ -74,7 +74,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
       * _Listenansicht_: Thumbnail-Anzeige erlaubt – jedoch keine Ansicht des digitalen Objekts in höherer Qualität in der Vollansicht
   * **Beispiele:**
     * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
-    * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](kuenstlerbuecher.md)
+    * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
     * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **reproduce**
   * **Relevanz:** Nein
