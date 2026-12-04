@@ -26,17 +26,17 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Bemerkung:**
     * Bestimmte Elemente des digitalen Objekts können flexibel heruntergeladen werden, wie zum Beispiel: Dateigruppen, IIIF-Manifeste, METS-Datei.
   * **Beispiele:**
-    * [Eingeschränkter Zugang – Arbeitsplätze Mediathek – Unter Aufsicht](/adjustments/aufsicht.md)
-    * [Eingeschränkte Nutzung – PC-Arbeitsplätze (SLUB)](/adjustments/kuenstlerbuecher.md)
-    * [Eingeschränkte Nutzung – Anmeldung](/adjustments/saechsischezeitung.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkte Nutzung - PC-Arbeitsplätze (SLUB)](/adjustments/kuenstlerbuecher.md)
+    * [Eingeschränkte Nutzung - Anmeldung](/adjustments/saechsischezeitung.md)
 * **index**
   * **Relevanz:** Ja
   * **Bemerkung:**
     * Volltexte (und verwandte Derivate) der digitalen Objekte werden indexiert und können durchsucht werden.
   * **Beispiele:**
-    * [Eingeschränkter Zugang – Arbeitsplätze Mediathek – Unter Aufsicht](/adjustments/aufsicht.md)
-    * [Eingeschränkte Nutzung – PC-Arbeitsplätze (SLUB)](/adjustments/kuenstlerbuecher.md)
-    * [Eingeschränkte Nutzung – Anmeldung](/adjustments/saechsischezeitung.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkte Nutzung - PC-Arbeitsplätze (SLUB)](/adjustments/kuenstlerbuecher.md)
+    * [Eingeschränkte Nutzung - Anmeldung](/adjustments/saechsischezeitung.md)
 * **lend**
   * **Relevanz:** Nein
   * **Bemerkung:**
@@ -62,9 +62,9 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
     * Die Veröffentlichung als Verlagsveröffentlichung wird nicht mit/in Kitodo.Presentation gesteuert.
     * Vgl. auch <https://github.com/slub/librml/issues/178>
   * **Beispiele:**
-    * [Eingeschränkter Zugang – Arbeitsplätze Mediathek – Unter Aufsicht](/adjustments/aufsicht.md)
-    * [Eingeschränkte Nutzung – PC-Arbeitsplätze (SLUB)](kuenstlerbuecher.md)
-    * [Eingeschränkte Nutzung – Anmeldung](/adjustments/saechsischezeitung.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkte Nutzung - PC-Arbeitsplätze (SLUB)](kuenstlerbuecher.md)
+    * [Eingeschränkte Nutzung - Anmeldung](/adjustments/saechsischezeitung.md)
 * **read**
   * **Relevanz:** Ja
   * **Bemerkung:**
@@ -73,9 +73,9 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
       * _Werkansicht_: Anzeige der Volltexte (falls Volltexte in einigen Fällen nur für die Indexierung angewendet werden dürfen)
       * _Listenansicht_: Thumbnail-Anzeige erlaubt – jedoch keine Ansicht des digitalen Objekts in höherer Qualität in der Vollansicht
   * **Beispiele:**
-    * [Eingeschränkter Zugang – Arbeitsplätze Mediathek – Unter Aufsicht](/adjustments/aufsicht.md)
-    * [Eingeschränkte Nutzung – PC-Arbeitsplätze (SLUB)](kuenstlerbuecher.md)
-    * [Eingeschränkte Nutzung – Anmeldung](/adjustments/saechsischezeitung.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkte Nutzung - PC-Arbeitsplätze (SLUB)](kuenstlerbuecher.md)
+    * [Eingeschränkte Nutzung - Anmeldung](/adjustments/saechsischezeitung.md)
 * **reproduce**
   * **Relevanz:** Nein
   * **Bemerkung:**
@@ -100,12 +100,12 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Relevanz:** Ja
   * **Bemerkung:** Zum Beispiel ist ein wissenschaftliches Interesse für die Nutzung/Ansicht des digitalen Objekts zu bestätigen.
   * **Beispiele:**
-    * [Eingeschränkter Zugang – Arbeitsplätze Mediathek – Unter Aufsicht](/adjustments/aufsicht.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
 * **concurrent**
   * **Relevanz:** Ja
   * **Bemerkung:** Ein digitales Objekt wird nur für eine bestimmte Anzahl gleichzeitiger Zugriffe angeboten (z. B. Durchsetzung "Einzelplatz").
   * **Beispiele:**
-    * [Eingeschränkter Zugang – Arbeitsplätze Mediathek – Unter Aufsicht](/adjustments/aufsicht.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Künstlerbücher](/adjustments/kuenstlerbuecher)
 * **count**
   * **Relevanz:** Nein
@@ -120,12 +120,12 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Relevanz:** Ja
   * **Bemerkung:** Kann für zwei Anwendungsfälle genutzt werden: Nutzergruppen (wissenschaftliche Nutzende, SLUB-Nutzende) oder IP-Adressenbereiche (Arbeitsplätze Mediathek/Lesesaal), um IP-Erfassung in METS zu vermeiden.
   * **Beispiele:**
-    * [Eingeschränkte Nutzung – Anmeldung](/adjustments/saechsischezeitung.md)
+    * [Eingeschränkte Nutzung - Anmeldung](/adjustments/saechsischezeitung.md)
 * **location**
   * **Relevanz:** ja
   * **Bemerkung:** Einschränkung auf IP-Adressen oder auf textlich formulierte Arbeitsplätze.
   * **Beispiele:**
-    * [Eingeschränkter Zugang – Arbeitsplätze Mediathek – Unter Aufsicht](/adjustments/aufsicht.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Künstlerbücher](/adjustments/kuenstlerbuecher)
 * **parts**
   * **Relevanz:** Ja
@@ -149,12 +149,12 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Relevanz:** Ja
   * **Bemerkung:** -
   * **Beispiele:**
-    * [Eingeschränkte Nutzung – Anmeldung](/adjustments/saechsischezeitung.md)
+    * [Eingeschränkte Nutzung - Anmeldung](/adjustments/saechsischezeitung.md)
 * **inside**
   * **Relevanz:** Ja
   * **Bemerkung:** Beschreibung der Arbeitsplätze
   * **Beispiele:**
-    * [Eingeschränkter Zugang – Arbeitsplätze Mediathek – Unter Aufsicht](/adjustments/aufsicht.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Künstlerbücher](/adjustments/kuenstlerbuecher)
 * **maxage**
   * **Relevanz:** Nein
@@ -183,12 +183,12 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Relevanz:** Ja
   * **Bemerkung:** Bestätigung des wissenschaftlichen Interesses oder anderen spezifischen Anforderungen.
   * **Beispiele:**
-    * [Eingeschränkter Zugang – Arbeitsplätze Mediathek – Persönlichkeitsrecht](/adjustments/persrecht.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze Mediathek – Persönlichkeitsrecht](/adjustments/persrecht.md)
 * **sessions**
   * **Relevanz:** Ja
   * **Bemerkung:** Anzahl der erlaubten parallelen Zugriffe auf eine Ressource.
   * **Beispiele:**
-    * [Eingeschränkter Zugang – Arbeitsplätze Mediathek – Unter Aufsicht](/adjustments/aufsicht.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Künstlerbücher](/adjustments/kuenstlerbuecher)
 * **subnet**
   * **Relevanz:** Nein
