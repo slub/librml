@@ -33,13 +33,13 @@ toc:
       - title: Beispiele
         url: adjustments_examples.html
         subnav:
-        - title: Eingeschränkte Nutzung – Nur Ansicht
+        - title: Eingeschränkte Nutzung - Nur Ansicht
           url: ansicht.html
-        - title: Eingeschränkte Zugang – Anmeldung
+        - title: Eingeschränkter Zugang - SLUB-Nutzende
           url: saechsischezeitung.html
-        - title: Eingeschränkte Zugang – PC-Arbeitsplätze (SLUB)
+        - title: Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)
           url: arbeitsplaetze.html
-        - title: Eingeschränkter Zugang – Arbeitsplätze Mediathek
+        - title: Eingeschränkter Zugang - Arbeitsplätze Mediathek
           url: mediathek.html
         - title: Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen
           url: sammlungen.html

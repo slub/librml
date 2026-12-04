@@ -1,4 +1,4 @@
-# Eingeschränkter Zugang - Anmeldung (Sächsische Zeitung)
+# Eingeschränkter Zugang - SLUB-Nutzende (Sächsische Zeitung)
 
 Diese LibRML-Beispiele reflektieren die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/sc-zt/1.0/> zusammengefasst sind.
 

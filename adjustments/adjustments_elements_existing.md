@@ -28,7 +28,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Beispiele:**
     * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
-    * [Eingeschränkter Zugang - Anmeldung](/adjustments/saechsischezeitung.md)
+    * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **index**
   * **Relevanz:** Ja
   * **Bemerkung:**
@@ -36,7 +36,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Beispiele:**
     * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
-    * [Eingeschränkter Zugang - Anmeldung](/adjustments/saechsischezeitung.md)
+    * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **lend**
   * **Relevanz:** Nein
   * **Bemerkung:**
@@ -64,7 +64,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Beispiele:**
     * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](kuenstlerbuecher.md)
-    * [Eingeschränkter Zugang - Anmeldung](/adjustments/saechsischezeitung.md)
+    * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **read**
   * **Relevanz:** Ja
   * **Bemerkung:**
@@ -75,7 +75,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Beispiele:**
     * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](kuenstlerbuecher.md)
-    * [Eingeschränkter Zugang - Anmeldung](/adjustments/saechsischezeitung.md)
+    * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **reproduce**
   * **Relevanz:** Nein
   * **Bemerkung:**
@@ -120,7 +120,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Relevanz:** Ja
   * **Bemerkung:** Kann für zwei Anwendungsfälle genutzt werden: Nutzergruppen (wissenschaftliche Nutzende, SLUB-Nutzende) oder IP-Adressenbereiche (Arbeitsplätze Mediathek/Lesesaal), um IP-Erfassung in METS zu vermeiden.
   * **Beispiele:**
-    * [Eingeschränkter Zugang - Anmeldung](/adjustments/saechsischezeitung.md)
+    * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **location**
   * **Relevanz:** ja
   * **Bemerkung:** Einschränkung auf IP-Adressen oder auf textlich formulierte Arbeitsplätze.
@@ -149,7 +149,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Relevanz:** Ja
   * **Bemerkung:** -
   * **Beispiele:**
-    * [Eingeschränkter Zugang - Anmeldung](/adjustments/saechsischezeitung.md)
+    * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **inside**
   * **Relevanz:** Ja
   * **Bemerkung:** Beschreibung der Arbeitsplätze
