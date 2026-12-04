@@ -1,4 +1,4 @@
-# Eingeschränkter Zugang - Arbeitsplätze SLUB Mediathek
+# Eingeschränkter Zugang - Arbeitsplätze Mediathek
 
 Diese LibRML-Beispiele reflektieren die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/ez-am/1.0/> zusammengefasst sind.
 
