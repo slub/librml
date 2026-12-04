@@ -1,8 +1,8 @@
 # Beispiele
 
 * [Eingeschränkte Nutzung – Nur Ansicht](ansicht.md)
-* [Eingeschränkte Nutzung – Anmeldung](saechsischezeitung.md)
-* [Eingeschränkte Nutzung – PC-Arbeitsplätze (SLUB)](kuenstlerbuecher.md)
+* [Eingeschränkter Zugang – Anmeldung](saechsischezeitung.md)
+* [Eingeschränkter Zugang – PC-Arbeitsplätze (SLUB)](kuenstlerbuecher.md)
 * [Eingeschränkter Zugang – Arbeitsplätze Mediathek](mediathek.md)
 * [Eingeschränkter Zugang – Arbeitsplätze Lesesaal Sammlungen](sammlungen.md)
 * [Gebrauchs- und Reklamegrafik](grafik.md)
