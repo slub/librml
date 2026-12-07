@@ -26,7 +26,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Bemerkung:**
     * Bestimmte Elemente des digitalen Objekts können flexibel heruntergeladen werden, wie zum Beispiel: Dateigruppen, IIIF-Manifeste, METS-Datei.
   * **Beispiele:**
-    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
     * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **index**
@@ -34,7 +34,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Bemerkung:**
     * Volltexte (und verwandte Derivate) der digitalen Objekte werden indexiert und können durchsucht werden.
   * **Beispiele:**
-    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
     * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **lend**
@@ -62,7 +62,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
     * Die Veröffentlichung als Verlagsveröffentlichung wird nicht mit/in Kitodo.Presentation gesteuert.
     * Vgl. auch <https://github.com/slub/librml/issues/178>
   * **Beispiele:**
-    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
     * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **read**
@@ -73,7 +73,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
       * _Werkansicht_: Anzeige der Volltexte (falls Volltexte in einigen Fällen nur für die Indexierung angewendet werden dürfen)
       * _Listenansicht_: Thumbnail-Anzeige erlaubt – jedoch keine Ansicht des digitalen Objekts in höherer Qualität in der Vollansicht
   * **Beispiele:**
-    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
     * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **reproduce**
@@ -100,12 +100,12 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Relevanz:** Ja
   * **Bemerkung:** Zum Beispiel ist ein wissenschaftliches Interesse für die Nutzung/Ansicht des digitalen Objekts zu bestätigen.
   * **Beispiele:**
-    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
 * **concurrent**
   * **Relevanz:** Ja
   * **Bemerkung:** Ein digitales Objekt wird nur für eine bestimmte Anzahl gleichzeitiger Zugriffe angeboten (z. B. Durchsetzung "Einzelplatz").
   * **Beispiele:**
-    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Künstlerbücher](/adjustments/kuenstlerbuecher)
 * **count**
   * **Relevanz:** Nein
@@ -125,7 +125,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Relevanz:** ja
   * **Bemerkung:** Einschränkung auf IP-Adressen oder auf textlich formulierte Arbeitsplätze.
   * **Beispiele:**
-    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Künstlerbücher](/adjustments/kuenstlerbuecher)
 * **parts**
   * **Relevanz:** Ja
@@ -154,7 +154,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Relevanz:** Ja
   * **Bemerkung:** Beschreibung der Arbeitsplätze
   * **Beispiele:**
-    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Künstlerbücher](/adjustments/kuenstlerbuecher)
 * **maxage**
   * **Relevanz:** Nein
@@ -188,7 +188,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Relevanz:** Ja
   * **Bemerkung:** Anzahl der erlaubten parallelen Zugriffe auf eine Ressource.
   * **Beispiele:**
-    * [Eingeschränkter Zugang - Arbeitsplätze Lesesaal Sammlungen](/adjustments/sammlungen.md)
+    * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
     * [Künstlerbücher](/adjustments/kuenstlerbuecher)
 * **subnet**
   * **Relevanz:** Nein
