@@ -1,6 +1,6 @@
 # Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen
 
-Diese LibRML-Beispiele reflektieren die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/ez-al/1-0/> zusammengefasst sind.
+Diese LibRML-Beispiele reflektieren die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/ez-al/1.0/> zusammengefasst sind.
 
 Die Digitalisate können nur an Arbeitsplätzen im [Lesesaal Sammlungen](https://www.slub-dresden.de/besuchen/oeffnungszeiten-und-standorte/zentralbibliothek/lesesaal-sammlungen) benutzt werden.
 
@@ -16,7 +16,7 @@ Umsetzung mit einem angepassten LibRML-Modell
             <mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="LibRML">
                 <mets:xmlData>
                     <libRML:libRML xmlns:libRML="http://librml.org/schema">
-                        <libRML:item usageguide="https://nutzungshinweis.slub-dresden.de/ez-al/1-0/">
+                        <libRML:item usageguide="https://nutzungshinweis.slub-dresden.de/ez-al/1.0/">
                             <libRML:action type="displaymetadata" permission="true"/>
                             <libRML:action type="download" permission="false"/>
                             <libRML:action type="index" permission="true">
@@ -49,7 +49,7 @@ Umsetzung mit dem derzeit gültigen LibRML-Modell
             <mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="LibRML">
                 <mets:xmlData>
                     <libRML:libRML xmlns:libRML="http://librml.org/schema">
-                        <libRML:item usageguide="https://nutzungshinweis.slub-dresden.de/ez-al/1-0/">
+                        <libRML:item usageguide="https://nutzungshinweis.slub-dresden.de/ez-al/1.0/">
                             <libRML:action type="displaymetadata" permission="true"/>
                             <libRML:action type="download" permission="false"/>
                             <libRML:action type="index" permission="true">

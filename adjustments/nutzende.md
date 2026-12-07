@@ -1,6 +1,6 @@
 # Eingeschränkter Zugang - SLUB-Nutzende
 
-Diese LibRML-Beispiele reflektieren die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/ez-nd/1-0/> zusammengefasst sind.
+Diese LibRML-Beispiele reflektieren die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/ez-nd/1.0/> zusammengefasst sind.
 
 ## Angepasstes LibRML
 
@@ -14,7 +14,7 @@ Umsetzung mit einem angepassten LibRML-Modell
             <mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="LibRML">
                 <mets:xmlData>
                     <libRML:libRML xmlns:libRML="http://librml.org/schema">
-                        <libRML:item usageguide="https://nutzungshinweis.slub-dresden.de/ez-nd/1-0/">
+                        <libRML:item usageguide="https://nutzungshinweis.slub-dresden.de/ez-nd/1.0/">
                             <libRML:action type="displaymetadata" permission="true"/>
                             <libRML:action type="download" permission="true">
                                 <libRML:restriction type="group" groups="SLUB-Nutzende"/>
@@ -47,7 +47,7 @@ Umsetzung mit dem derzeit gültigen LibRML-Modell
             <mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="LibRML">
                 <mets:xmlData>
                     <libRML:libRML xmlns:libRML="http://librml.org/schema">
-                        <libRML:item usageguide="https://nutzungshinweis.slub-dresden.de/ez-nd/1-0/">
+                        <libRML:item usageguide="https://nutzungshinweis.slub-dresden.de/ez-nd/1.0/">
                             <libRML:action type="displaymetadata" permission="true"/>
                             <libRML:action type="download" permission="true">
                                 <libRML:restriction type="group" groups="SLUB-Nutzende"/>
