@@ -36,7 +36,7 @@ toc:
         - title: Eingeschränkte Nutzung - Nur Ansicht
           url: ansicht.html
         - title: Eingeschränkter Zugang - SLUB-Nutzende
-          url: saechsischezeitung.html
+          url: nutzende.html
         - title: Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)
           url: arbeitsplaetze.html
         - title: Eingeschränkter Zugang - Arbeitsplätze Mediathek
@@ -45,11 +45,11 @@ toc:
           url: sammlungen.html
         - title: Gebrauchs- und Reklamegrafik
           url: grafik.html
-        -title: Klemperer
+        - title: Klemperer
           url: klemperer.html
-        -title: Künstlerbücher
+        - title: Künstlerbücher
           url: kuenstlerbuecher.html
-        -title: Sächsische Zeitung\n
+        - title: Sächsische Zeitung\n
           url: saechsischezeitung.html
       - title: Bestehende Elemente für Retrodigitalisate
         url: adjustments_elements_existing.html
