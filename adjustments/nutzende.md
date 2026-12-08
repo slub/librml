@@ -18,11 +18,8 @@ Umsetzung mit einem angepassten LibRML-Modell
                             <libRML:action type="displaymetadata" permission="true"/>
                             <libRML:action type="download" permission="true">
                                 <libRML:restriction type="group" groups="SLUB-Nutzende"/>
-                                <libRML:restriction type="mets" filegroups="DOWNLOAD ORIGINAL"/>
                             </libRML:action>
-                            <libRML:action type="index" permission="true">
-                                <libRML:restriction type="group" groups="SLUB-Nutzende"/>
-                            </libRML:action>
+                            <libRML:action type="index" permission="true"/>
                             <libRML:action type="read" permission="true">
                                 <libRML:restriction type="group" groups="SLUB-Nutzende"/>
                             </libRML:action>
@@ -52,9 +49,7 @@ Umsetzung mit dem derzeit gültigen LibRML-Modell
                             <libRML:action type="download" permission="true">
                                 <libRML:restriction type="group" groups="SLUB-Nutzende"/>
                             </libRML:action>
-                            <libRML:action type="index" permission="true">
-                                <libRML:restriction type="group" groups="SLUB-Nutzende"/>
-                            </libRML:action>
+                            <libRML:action type="index" permission="true"/>
                             <libRML:action type="read" permission="true">
                                 <libRML:restriction type="group" groups="SLUB-Nutzende"/>
                             </libRML:action>
