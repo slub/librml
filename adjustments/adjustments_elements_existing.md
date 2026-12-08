@@ -27,7 +27,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
     * Bestimmte Elemente des digitalen Objekts können flexibel heruntergeladen werden, wie zum Beispiel: Dateigruppen, IIIF-Manifeste, METS-Datei.
   * **Beispiele:**
     * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
-    * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze SLUB Dresden](/adjustments/arbeitsplaetze.md)
     * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **index**
   * **Relevanz:** Ja
@@ -35,7 +35,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
     * Volltexte (und verwandte Derivate) der digitalen Objekte werden indexiert und können durchsucht werden.
   * **Beispiele:**
     * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
-    * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze SLUB Dresden](/adjustments/arbeitsplaetze.md)
     * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **lend**
   * **Relevanz:** Nein
@@ -63,7 +63,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
     * Vgl. auch <https://github.com/slub/librml/issues/178>
   * **Beispiele:**
     * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
-    * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze SLUB Dresden](/adjustments/arbeitsplaetze.md)
     * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **read**
   * **Relevanz:** Ja
@@ -74,7 +74,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
       * _Listenansicht_: Thumbnail-Anzeige erlaubt – jedoch keine Ansicht des digitalen Objekts in höherer Qualität in der Vollansicht
   * **Beispiele:**
     * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
-    * [Eingeschränkter Zugang - PC-Arbeitsplätze (SLUB)](/adjustments/arbeitsplaetze.md)
+    * [Eingeschränkter Zugang - Arbeitsplätze SLUB Dresden](/adjustments/arbeitsplaetze.md)
     * [Eingeschränkter Zugang - SLUB-Nutzende](/adjustments/saechsischezeitung.md)
 * **reproduce**
   * **Relevanz:** Nein
