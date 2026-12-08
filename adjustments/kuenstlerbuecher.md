@@ -2,6 +2,8 @@
 
 Diese LibRML-Beispiele reflektieren die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/kr-bu/1.0/> zusammengefasst sind.
 
+Die Digitalisate können nur an lokalen [PC-Arbeitsplätzen](https://www.slub-dresden.de/besuchen/arbeitsplaetze-und-arbeitsraeume/pc-arbeitsplaetze) benutzt werden.
+
 ## Angepasstes LibRML
 
 Umsetzung mit einem angepassten LibRML-Modell
@@ -18,8 +20,7 @@ Umsetzung mit einem angepassten LibRML-Modell
                             <libRML:action type="displaymetadata" permission="true"/>
                             <libRML:action type="download" permission="false"/>
                             <libRML:action type="index" permission="true">
-                                <libRML:restriction type="concurrent" sessions="1"/>
-                                <libRML:restriction type="location" inside="SLUB-PC-Arbeitsplaetze"/>
+                                <libRML:restriction type="location" inside="SLUB-PC-Arbeitsplaetze-Mediathek"/>
                             </libRML:action>
                             <libRML:action type="read" permission="true">
                                 <libRML:restriction type="concurrent" sessions="1"/>
