@@ -1,4 +1,4 @@
-# Eingeschränkter Zugang - SLUB-Nutzende
+# Eingeschränkter Zugang - Nutzende SLUB Dresden
 
 Dieses LibRML-Beispiel reflektiert die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/ez-nd/1.0/> zusammengefasst sind.
 

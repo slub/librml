@@ -1,7 +1,7 @@
 # Beispiele
 
 * [Eingeschränkte Nutzung - Nur Ansicht](ansicht.md)
-* [Eingeschränkter Zugang - Anmeldung](nutzende.md)
+* [Eingeschränkter Zugang - Nutzende SLUB Dresden](nutzende.md)
 * [Eingeschränkter Zugang - Arbeitsplätze SLUB Dresden](arbeitsplaetze.md)
 * [Eingeschränkter Zugang - Arbeitsplätze Mediathek](mediathek.md)
 * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](sammlungen.md)
