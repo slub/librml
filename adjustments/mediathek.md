@@ -1,12 +1,8 @@
 # Eingeschränkter Zugang - Arbeitsplätze Mediathek
 
-Diese LibRML-Beispiele reflektieren die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/ez-am/1.0/> zusammengefasst sind.
+Dieses LibRML-Beispiel reflektiert die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/ez-am/1.0/> zusammengefasst sind.
 
 Die Digitalisate können nur an Arbeitsplätzen in der [SLUB Mediathek](https://www.slub-dresden.de/besuchen/arbeitsplaetze-arbeitsraeume/slub-mediathek) benutzt werden.
-
-## Angepasstes LibRML
-
-Umsetzung mit einem angepassten LibRML-Modell
 
 ```xml
 <mets:mets xmlns:mets="http://www.loc.gov/METS/">

@@ -1,10 +1,6 @@
 # Eingeschränkter Zugang - SLUB-Nutzende
 
-Diese LibRML-Beispiele reflektieren die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/ez-nd/1.0/> zusammengefasst sind.
-
-## Angepasstes LibRML
-
-Umsetzung mit einem angepassten LibRML-Modell
+Dieses LibRML-Beispiel reflektiert die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/ez-nd/1.0/> zusammengefasst sind.
 
 ```xml
 <mets:mets xmlns:mets="http://www.loc.gov/METS/">

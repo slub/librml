@@ -1,13 +1,9 @@
 # Eingeschränkter Zugang - Arbeitsplätze Mediathek - Persönlichkeitsrecht
 
-Diese LibRML-Beispiele reflektieren die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/ez-am-pr/1.0/> zusammengefasst sind.
+Dieses LibRML-Beispiel reflektiert die Rechte- und Nutzungshinweise, die unter <https://nutzungshinweis.slub-dresden.de/ez-am-pr/1.0/> zusammengefasst sind.
 
 Der Nutzungshinweis <https://nutzungshinweis.slub-dresden.de/ez-am-pr/1.0/> wird nicht mehr angewendet.
 Die Seite wird nicht gelöscht, aber nicht nicht mehr angepasst (Stand: Oktober 2026).
-
-## Angepasstes LibRML
-
-Umsetzung mit einem angepassten LibRML-Modell
 
 ```xml
 <mets:mets xmlns:mets="http://www.loc.gov/METS/">
