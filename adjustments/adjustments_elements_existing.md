@@ -98,9 +98,7 @@ Ziel ist unter anderem die Erstellung eines Anwendungsprofils für Retrodigitali
   * **Bemerkung:** Die Beschränkung des Objekts durch dieses Constraint ist vorerst nicht vorgesehen.
 * **agreement**
   * **Relevanz:** Ja
-  * **Bemerkung:** Zum Beispiel ist ein wissenschaftliches Interesse für die Nutzung/Ansicht des digitalen Objekts zu bestätigen.
-  * **Beispiele:**
-    * [Eingeschränkter Zugang - Arbeitsplatz Lesesaal Sammlungen](/adjustments/sammlungen.md)
+  * **Bemerkung:** Den geltenden Nutzungsbedingungen ist für die Nutzung/Ansicht des digitalen Objekts aktiv zuzustimmen.
 * **concurrent**
   * **Relevanz:** Ja
   * **Bemerkung:** Ein digitales Objekt wird nur für eine bestimmte Anzahl gleichzeitiger Zugriffe angeboten (z. B. Durchsetzung "Einzelplatz").

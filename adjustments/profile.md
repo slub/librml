@@ -43,7 +43,8 @@ Zudem werden in _Kitodo.Presemtation_ noch fehlende Funktionen nicht berücksich
 ### Einschränkungen (Constraints)
 
 - **age**
-- **agreement**
+- **agreement**\
+  Kommentar: Es muss ein Verweis zu den geltenden Nutzungsbedingungen (in `usageguide`) vorhanden sein.
 - **mets**\
   Kommentar: Es werden die auswertbaren Dateigruppen in der METS-Datei des Objekts bestimmt.
 - **concurrent**
