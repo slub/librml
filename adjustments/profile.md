@@ -44,7 +44,8 @@ Zudem werden in _Kitodo.Presemtation_ noch fehlende Funktionen nicht berücksich
 
 - **age**
 - **agreement**\
-  Kommentar: Es muss ein Verweis zu den geltenden Nutzungsbedingungen (in `usageguide`) vorhanden sein.
+  Kommentar: Es muss ein Verweis zu den geltenden Nutzungsbedingungen (in `usageguide`) vorhanden sein.\
+  Aktuell in Kitodo.Presentation noch nicht umsetzbar.
 - **mets**\
   Kommentar: Es werden die auswertbaren Dateigruppen in der METS-Datei des Objekts bestimmt.
 - **concurrent**
