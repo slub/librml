@@ -20,9 +20,7 @@ Umsetzung mit einem angepassten LibRML-Modell
                                 <libRML:action type="download" permission="true">
                                     <libRML:restriction type="mets" filegroups="DEFAULT DOWNLOAD"/>
                                 </libRML:action>
-                                <libRML:action type="index" permission="true">
-                                    <libRML:restriction type="mets" filegroups="FULLTEXT"/>
-                                </libRML:action>
+                                <libRML:action type="index" permission="true"/>
                                 <libRML:action type="read" permission="true">
                                     <libRML:restriction type="mets" filegroups="DEFAULT FULLTEXT THUMBS"/>
                                 </libRML:action>
