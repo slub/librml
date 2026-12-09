@@ -16,9 +16,7 @@ Dieses LibRML-Beispiel reflektiert die Rechte- und Nutzungshinweise, die unter <
                                 <libRML:restriction type="group" groups="SLUB-Nutzende"/>
                                 <libRML:restriction type="mets" filegroups="DOWNLOAD ORIGINAL"/>
                             </libRML:action>
-                            <libRML:action type="index" permission="true">
-                                <libRML:restriction type="group" groups="SLUB-Nutzende"/>
-                            </libRML:action>
+                            <libRML:action type="index" permission="true"/>
                             <libRML:action type="read" permission="true">
                                 <libRML:restriction type="group" groups="SLUB-Nutzende"/>
                             </libRML:action>
